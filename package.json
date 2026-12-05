@@ -1,0 +1,23 @@
+{
+  "name": "@nbrain/webmcp-kit",
+  "version": "1.0.0",
+  "description": "W3C WebMCP (document.modelContext / navigator.modelContext) browser agent toolkit with human-in-the-loop confirmation and .well-known/mcp.json + llms-full.txt builders",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "test": "node --test test/webmcp.test.mjs"
+  },
+  "keywords": [
+    "webmcp",
+    "modelcontext",
+    "w3c",
+    "mcp",
+    "ai-agents",
+    "llms-txt",
+    "nbrain"
+  ],
+  "author": "Eng. Nadeem Mohamed Badr El-Din <nadeem@nbra.in>",
+  "license": "MIT"
+}

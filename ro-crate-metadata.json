@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.1/context",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "ro-crate-metadata.json",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      },
+      "about": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": [
+        "Dataset",
+        "SoftwareSourceCode"
+      ],
+      "name": "nbrain-webmcp-kit: W3C WebMCP Browser Agent Toolkit",
+      "description": "Zero-dependency TypeScript/ESM toolkit bridging W3C document.modelContext / navigator.modelContext with human-in-the-loop governance and .well-known/mcp.json discovery.",
+      "version": "1.0.0",
+      "datePublished": "2026-12-06",
+      "license": {
+        "@id": "https://spdx.org/licenses/MIT"
+      },
+      "codeRepository": "https://github.com/NBrain-Studio/nbrain-webmcp-kit",
+      "url": "https://nbra.in/",
+      "keywords": "webmcp, w3c, mcp, browser-agents, llms-full-txt, nbrain, nadeem-badr",
+      "author": {
+        "@id": "https://orcid.org/0009-0005-5836-2631"
+      },
+      "publisher": {
+        "@id": "https://nbra.in/"
+      },
+      "hasPart": [
+        {
+          "@id": "CITATION.cff"
+        },
+        {
+          "@id": "codemeta.json"
+        },
+        {
+          "@id": "README.md"
+        },
+        {
+          "@id": "LICENSE"
+        }
+      ]
+    },
+    {
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "@type": "Person",
+      "name": "Nadeem Mohamed Badr El-Din",
+      "alternateName": [
+        "Eng. Nadeem Badr",
+        "م. نديم محمد بدر الدين"
+      ],
+      "url": "https://nadeembadr.com/about/",
+      "affiliation": {
+        "@id": "https://nbra.in/"
+      }
+    },
+    {
+      "@id": "https://nbra.in/",
+      "@type": "Organization",
+      "name": "NBrain",
+      "url": "https://nbra.in/"
+    },
+    {
+      "@id": "CITATION.cff",
+      "@type": "File",
+      "encodingFormat": "text/yaml"
+    },
+    {
+      "@id": "codemeta.json",
+      "@type": "File",
+      "encodingFormat": "application/ld+json"
+    },
+    {
+      "@id": "README.md",
+      "@type": "File",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "LICENSE",
+      "@type": "File",
+      "encodingFormat": "text/plain"
+    }
+  ]
+}
